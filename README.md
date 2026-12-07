@@ -183,6 +183,7 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
+_No recent public activity._
 <!--END_SECTION:activity-->
 
 ---
