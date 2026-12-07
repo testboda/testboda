@@ -111,6 +111,55 @@ I'm **Abdallah**, a **Backend Developer** from **Egypt 🇪🇬** focused on **N
 <h3 align="center">📈 My Coding Habits</h3>
 
 <!--START_SECTION:habits-->
+**🐱 My GitHub Data** 
+
+> 📦 210 Bytes Used in GitHub's Storage 
+ > 
+> 🏆 2 Contributions in the Year 2026
+ > 
+> 💼 Opted to Hire
+ > 
+> 📜 1 Public Repository 
+ > 
+> 🔑 1 Private Repository 
+ > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🌆 Daytime                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🌃 Evening                1 commits           █████████████████████████   100.00 % 
+🌙 Night                  0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+```
+📅 **I'm Most Productive on Monday** 
+
+```text
+Monday                   1 commits           █████████████████████████   100.00 % 
+Tuesday                  0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Wednesday                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Thursday                 0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Friday                   0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Saturday                 0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Sunday                   0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Africa/Cairo
+```
+
+**I Mostly Code in TypeScript** 
+
+```text
+TypeScript               1 repo              █████████████████████████   100.00 % 
+```
+
+
+
+
+ Last Updated on 07/12/2026 18:05:07 UTC
 <!--END_SECTION:habits-->
 
 ## 🧊 Contributions in 3D
